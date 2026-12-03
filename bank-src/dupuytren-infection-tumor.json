@@ -1,0 +1,188 @@
+[
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Which Dupuytren cord puts the digital nerve at **highest risk**?",
+    "options": [
+      {
+        "text": "Central cord",
+        "correct": false
+      },
+      {
+        "text": "Pretendinous cord",
+        "correct": false
+      },
+      {
+        "text": "Spiral cord",
+        "correct": true
+      },
+      {
+        "text": "Natatory cord",
+        "correct": false
+      }
+    ],
+    "explanation": "Spiral cord (pretendinous band + spiral band + lateral digital sheet + Grayson's) displaces the NV bundle **central and superficial**. Cleland's ligament is not involved.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "dupuytren"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Most sensitive Kanavel sign of flexor tenosynovitis?",
+    "options": [
+      {
+        "text": "Tenderness along the sheath",
+        "correct": false
+      },
+      {
+        "text": "Flexed resting posture",
+        "correct": false
+      },
+      {
+        "text": "Fusiform swelling",
+        "correct": false
+      },
+      {
+        "text": "Pain on passive extension",
+        "correct": true
+      }
+    ],
+    "explanation": "Treat with urgent sheath irrigation and IV antibiotics.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "infection"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Painful **herpetic whitlow** in a nurse. Management?",
+    "options": [
+      {
+        "text": "Incision and drainage",
+        "correct": false
+      },
+      {
+        "text": "Fishmouth incision",
+        "correct": false
+      },
+      {
+        "text": "IV flucloxacillin",
+        "correct": false
+      },
+      {
+        "text": "Antivirals and no incision",
+        "correct": true
+      }
+    ],
+    "explanation": "Incising risks bacterial superinfection and viral spread.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "infection"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Subungual blue spot, severe pinpoint pain and cold intolerance. Diagnosis?",
+    "options": [
+      {
+        "text": "Enchondroma",
+        "correct": false
+      },
+      {
+        "text": "Mucous cyst",
+        "correct": false
+      },
+      {
+        "text": "Glomus tumor",
+        "correct": true
+      },
+      {
+        "text": "Subungual melanoma",
+        "correct": false
+      }
+    ],
+    "explanation": "Triad: pain, cold intolerance, point tenderness (Love pin test). MRI; excise through the nail bed.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "tumor"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Multiple enchondromas **plus** soft-tissue hemangiomas:",
+    "options": [
+      {
+        "text": "Gorlin syndrome",
+        "correct": false
+      },
+      {
+        "text": "Maffucci syndrome",
+        "correct": true
+      },
+      {
+        "text": "Ollier disease",
+        "correct": false
+      },
+      {
+        "text": "Proteus syndrome",
+        "correct": false
+      }
+    ],
+    "explanation": "Ollier = enchondromas alone. Maffucci adds hemangiomas and a higher chondrosarcoma risk.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "tumor"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Fish-tank owner with indolent tenosynovitis. Culture at what temperature?",
+    "options": [
+      {
+        "text": "37 °C for Staphylococcus",
+        "correct": false
+      },
+      {
+        "text": "Room temperature for Sporothrix only",
+        "correct": false
+      },
+      {
+        "text": "30–32 °C for Mycobacterium marinum",
+        "correct": true
+      },
+      {
+        "text": "42 °C for Campylobacter",
+        "correct": false
+      }
+    ],
+    "explanation": "*M. marinum* grows best at lower temperatures; treat with a long multidrug course.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "infection"
+    ]
+  }
+]

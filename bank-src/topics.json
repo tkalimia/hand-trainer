@@ -30,6 +30,36 @@
       "name": "Soft Tissue",
       "color": "#7a4fbb",
       "description": ""
+    },
+    {
+      "id": "congenital",
+      "name": "Congenital",
+      "color": "#c0446b",
+      "description": "RLD, thumb hypoplasia, syndactyly, polydactyly, OUT"
+    },
+    {
+      "id": "trauma-replant",
+      "name": "Mangled & Replant",
+      "color": "#a33b2b",
+      "description": "Mangled upper extremity, replantation"
+    },
+    {
+      "id": "brachial-plexus",
+      "name": "Brachial Plexus",
+      "color": "#3b6fa3",
+      "description": "Pre/postganglionic, nerve transfers, obstetric palsy"
+    },
+    {
+      "id": "arthritis",
+      "name": "Arthritis",
+      "color": "#6b5b95",
+      "description": "Rheumatoid hand, OA, fusion angles"
+    },
+    {
+      "id": "dupuytren-infection-tumor",
+      "name": "Dupuytren, Infection, Tumor",
+      "color": "#4f7a6b",
+      "description": ""
     }
   ]
 }

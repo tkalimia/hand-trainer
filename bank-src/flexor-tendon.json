@@ -50,5 +50,191 @@
       "pulleys",
       "anatomy"
     ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "How many core strands allow **early active motion** after zone II flexor repair?",
+    "options": [
+      {
+        "text": "8 strands without epitendinous suture",
+        "correct": false
+      },
+      {
+        "text": "2 strands with a locking loop",
+        "correct": false
+      },
+      {
+        "text": "2 strands plus a running epitendinous suture",
+        "correct": false
+      },
+      {
+        "text": "4–6 strands plus an epitendinous suture",
+        "correct": true
+      }
+    ],
+    "explanation": "Repair strength scales with strands crossing the repair. Epitendinous suture adds strength and reduces gapping (>3 mm gapping → adhesions and rupture).",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "repair"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Which pulleys are critical to prevent bowstringing?",
+    "options": [
+      {
+        "text": "C1 and C3",
+        "correct": false
+      },
+      {
+        "text": "A3 and A5",
+        "correct": false
+      },
+      {
+        "text": "A2 and A4",
+        "correct": true
+      },
+      {
+        "text": "A1 and A3",
+        "correct": false
+      }
+    ],
+    "explanation": "A2 and A4 are the key annular pulleys; venting A4 or part of A2 to allow glide is acceptable.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "pulleys"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Leddy-Packer **type I** FDP avulsion. Timing of repair?",
+    "options": [
+      {
+        "text": "Up to 6 weeks — held at the PIP by the long vinculum",
+        "correct": false
+      },
+      {
+        "text": "Nonoperative — DIP fusion later",
+        "correct": false
+      },
+      {
+        "text": "Urgent ORIF of a large fragment at A4",
+        "correct": false
+      },
+      {
+        "text": "Within ~7–10 days — tendon retracted to the palm with vincula torn",
+        "correct": true
+      }
+    ],
+    "explanation": "Type I loses blood supply from both vincula, so the tendon softens and shortens quickly. Type II (at PIP) can wait longer; type III has a large fragment at A4.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "jersey-finger"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "A patient can't fully flex the adjacent fingers after FDP repair. Most likely cause?",
+    "options": [
+      {
+        "text": "Lumbrical plus finger",
+        "correct": false
+      },
+      {
+        "text": "A2 pulley rupture",
+        "correct": false
+      },
+      {
+        "text": "Quadriga — FDP advanced too far (>1 cm)",
+        "correct": true
+      },
+      {
+        "text": "Repair rupture",
+        "correct": false
+      }
+    ],
+    "explanation": "Index-sparing common FDP muscle belly: shortening one FDP limits excursion of the neighbours.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "complications"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "**Elson test**: which finding means the central slip is ruptured?",
+    "options": [
+      {
+        "text": "Floppy DIP during resisted PIP extension",
+        "correct": false
+      },
+      {
+        "text": "Inability to flex the DIP with PIP blocked",
+        "correct": false
+      },
+      {
+        "text": "PIP hyperextension with DIP flexion",
+        "correct": false
+      },
+      {
+        "text": "Rigid DIP extension during resisted PIP extension from 90°",
+        "correct": true
+      }
+    ],
+    "explanation": "With the central slip gone, the lateral bands carry the extension force to the DIP, making it rigid. Splint PIP straight, DIP free.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "extensor"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Zone V extensor laceration over the MCP after a punch. Organism and management?",
+    "options": [
+      {
+        "text": "Pasteurella — splint and oral cephalexin",
+        "correct": false
+      },
+      {
+        "text": "Aeromonas — ciprofloxacin only",
+        "correct": false
+      },
+      {
+        "text": "Staph aureus — primary repair in clinic",
+        "correct": false
+      },
+      {
+        "text": "Eikenella corrodens — explore and wash out, amoxicillin-clavulanate",
+        "correct": true
+      }
+    ],
+    "explanation": "A fight bite is a joint penetration until proven otherwise.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "extensor"
+    ]
   }
 ]

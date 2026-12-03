@@ -1,0 +1,106 @@
+[
+  {
+    "type": "read",
+    "stem": "## Brachial plexus essentials\n\n**Randy Travis Drinks Cold Beer** — roots, trunks, divisions, cords, branches.\n\n**Preganglionic signs:** Horner's · winged scapula · rhomboid weakness · elevated hemidiaphragm · pseudomeningocele · **normal SNAPs in a numb limb**.\n\n**Priorities:** elbow flexion → shoulder → hand sensation.\n\n**Transfers:** Oberlin (ulnar fascicle → biceps) ± median → brachialis · spinal accessory → suprascapular · triceps long head → axillary · intercostals → MC · FFMT (gracilis).\n\n**Recall:** numb arm, good SNAP — bad news.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "overview"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Flail, anesthetic arm with **normal sensory nerve action potentials**. Meaning?",
+    "options": [
+      {
+        "text": "Neurapraxia, likely to recover in weeks",
+        "correct": false
+      },
+      {
+        "text": "Postganglionic injury with good recovery potential",
+        "correct": false
+      },
+      {
+        "text": "Preganglionic root avulsion — poor prognosis for direct repair",
+        "correct": true
+      },
+      {
+        "text": "Conversion disorder",
+        "correct": false
+      }
+    ],
+    "explanation": "The dorsal root ganglion is intact distal to the lesion, so SNAPs persist. Plan nerve transfers.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "diagnosis"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Upper trunk injury: classic transfers to restore **shoulder abduction**?",
+    "options": [
+      {
+        "text": "Oberlin transfer",
+        "correct": false
+      },
+      {
+        "text": "Phrenic → median",
+        "correct": false
+      },
+      {
+        "text": "Spinal accessory → suprascapular plus triceps branch → axillary",
+        "correct": true
+      },
+      {
+        "text": "Intercostals → musculocutaneous",
+        "correct": false
+      }
+    ],
+    "explanation": "Dual reinnervation of supraspinatus and deltoid gives the best abduction. Oberlin restores elbow flexion.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "transfers"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Closed traction plexus injury with no recovery. When should surgery happen?",
+    "options": [
+      {
+        "text": "Immediately within 72 hours",
+        "correct": false
+      },
+      {
+        "text": "Only after 2 years",
+        "correct": false
+      },
+      {
+        "text": "By about 3–6 months",
+        "correct": true
+      },
+      {
+        "text": "After 12 months of observation",
+        "correct": false
+      }
+    ],
+    "explanation": "Wait ~3 months for spontaneous recovery, but operate before the end-plate clock runs out. Open sharp injuries are explored early.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "timing"
+    ]
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "type": "read",
+    "stem": "## Radial longitudinal deficiency\n\n**Hook:** hand falls off the radial side of a short forearm; the thumb is usually missing too.\n\n**Associations:** VACTERL · Holt-Oram (cardiac) · TAR (thrombocytopenia, *thumb present*) · Fanconi anemia (chromosomal breakage test).\n\n**Work-up:** echo, renal US, spine films, CBC.\n\n**Bayne & Klug (+James):** N normal radius, thumb hypoplasia · 0 carpal only · 1 short distal radius · 2 hypoplastic radius · 3 partial absence · 4 total absence (most common).\n\n**Sequence:** stretch/distraction → centralization/radialization (6–12 mo) → pollicization.\n\n**Recall:** elbow first, wrist second, thumb third.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "rld"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Infant with an **absent radius but a present thumb**. Which blood test matters most?",
+    "options": [
+      {
+        "text": "Serum calcium",
+        "correct": false
+      },
+      {
+        "text": "Hemoglobin electrophoresis",
+        "correct": false
+      },
+      {
+        "text": "Chromosomal breakage test",
+        "correct": false
+      },
+      {
+        "text": "Platelet count (TAR syndrome)",
+        "correct": true
+      }
+    ],
+    "explanation": "**TAR** = thrombocytopenia–absent radius, and the thumb is characteristically **present**. Fanconi anemia (breakage test) is the other haematological association, but the present thumb points to TAR.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "rld"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Radial club hand, thumb absent, **normal CBC** today. Which test must still be ordered?",
+    "options": [
+      {
+        "text": "None — normal CBC excludes marrow disease",
+        "correct": false
+      },
+      {
+        "text": "Karyotype for trisomy 18 only",
+        "correct": false
+      },
+      {
+        "text": "Chromosomal breakage test (DEB/MMC) for Fanconi anemia",
+        "correct": true
+      },
+      {
+        "text": "Platelet function assay",
+        "correct": false
+      }
+    ],
+    "explanation": "Fanconi anemia marrow failure usually appears **years later** (around age 6–8), so a normal CBC does not exclude it. Get the breakage test, plus echo, renal US and spine films.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "rld"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Which finding is the strongest contraindication to **centralization** in radial longitudinal deficiency?",
+    "options": [
+      {
+        "text": "Age under 1 year",
+        "correct": false
+      },
+      {
+        "text": "Bayne type 4 deficiency",
+        "correct": false
+      },
+      {
+        "text": "Absent elbow flexion",
+        "correct": true
+      },
+      {
+        "text": "Associated thumb aplasia",
+        "correct": false
+      }
+    ],
+    "explanation": "Without elbow flexion the radially deviated hand is the child's only route to the mouth. Other contraindications: mild deformity with good function, adapted adult, medically unfit.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "rld"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Blauth thumb hypoplasia: what separates **IIIA** from **IIIB**?",
+    "options": [
+      {
+        "text": "Width of the first web space",
+        "correct": false
+      },
+      {
+        "text": "Stability of the CMC joint",
+        "correct": true
+      },
+      {
+        "text": "Presence of thenar muscles",
+        "correct": false
+      },
+      {
+        "text": "Presence of the FPL",
+        "correct": false
+      }
+    ],
+    "explanation": "IIIA = stable CMC → reconstruct. IIIB = unstable CMC → **pollicize** (as for IV and V).",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "thumb-hypoplasia"
+    ]
+  },
+  {
+    "type": "read",
+    "stem": "## Blauth (modified Manske) thumb hypoplasia\n\n| Type | Findings | Treatment |\n| --- | --- | --- |\n| I | Small, all parts | None |\n| II | Tight web, UCL laxity, thenar hypoplasia | Web deepening, UCL, opponensplasty |\n| IIIA | + extrinsic anomalies, **stable** CMC | Reconstruct |\n| IIIB | + extrinsic anomalies, **unstable** CMC | Pollicize |\n| IV | Floating thumb | Pollicize |\n| V | Absent | Pollicize |",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "thumb-hypoplasia"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Which Wassel radial polydactyly type is **most common**?",
+    "options": [
+      {
+        "text": "Type VII (triphalangeal component)",
+        "correct": false
+      },
+      {
+        "text": "Type II (duplicated distal phalanx)",
+        "correct": false
+      },
+      {
+        "text": "Type IV (duplicated proximal phalanx)",
+        "correct": true
+      },
+      {
+        "text": "Type VI (duplicated metacarpal)",
+        "correct": false
+      }
+    ],
+    "explanation": "Wassel IV is the most common. Reconstruct rather than amputate: keep the ulnar thumb, transfer the RCL and APB insertion from the excised radial thumb.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "polydactyly"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Why are **border-digit** syndactylies (thumb–index, ring–small) released early?",
+    "options": [
+      {
+        "text": "They have a higher rate of shared nail fold",
+        "correct": false
+      },
+      {
+        "text": "Neurovascular anatomy is simpler",
+        "correct": false
+      },
+      {
+        "text": "Unequal digit lengths cause progressive angular and rotational deformity",
+        "correct": true
+      },
+      {
+        "text": "Skin grafts take better in infancy",
+        "correct": false
+      }
+    ],
+    "explanation": "Length mismatch tethers growth. Release around 6 months; never release both sides of one finger at once (vascular risk).",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "syndactyly"
+    ]
+  }
+]

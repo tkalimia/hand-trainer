@@ -1,0 +1,141 @@
+[
+  {
+    "type": "read",
+    "stem": "## Rheumatoid hand\n\n**Hook:** carpus slides **ulnar and volar**, metacarpals swing **radial**, fingers drift **ulnar** — the zig-zag.\n\n- **Vaughan-Jackson:** caput ulnae → extensor ruptures ulnar to radial (EDM first).\n- **Mannerfelt-Norman:** FPL over a scaphoid spur — commonest flexor rupture.\n- Can't extend fingers: rupture vs MCP subluxation vs PIN compression (tenodesis test).\n- Nalebuff thumb: I boutonnière (most common), III swan neck.\n- Proximal before distal; prophylactic tenosynovectomy before ruptures.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "ra"
+    ]
+  },
+  {
+    "type": "multi",
+    "difficulty": "hard",
+    "stem": "RA patient suddenly can't extend the ring and small fingers. Select **all** possible causes.",
+    "options": [
+      {
+        "text": "Ulnar nerve compression at Guyon's canal",
+        "correct": false
+      },
+      {
+        "text": "Extensor tendon subluxation at the MCP",
+        "correct": true
+      },
+      {
+        "text": "Trigger finger",
+        "correct": false
+      },
+      {
+        "text": "Extensor tendon rupture (Vaughan-Jackson)",
+        "correct": true
+      },
+      {
+        "text": "PIN compression from elbow synovitis",
+        "correct": true
+      }
+    ],
+    "explanation": "Tenodesis test: if fingers extend with passive wrist flexion, the tendons are intact (PIN palsy or subluxation).",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "ra"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Commonest **flexor** tendon rupture in rheumatoid arthritis?",
+    "options": [
+      {
+        "text": "Small FDS at the A1 pulley",
+        "correct": false
+      },
+      {
+        "text": "Index FDP at the hook of hamate",
+        "correct": false
+      },
+      {
+        "text": "FPL over a scaphoid osteophyte (Mannerfelt-Norman)",
+        "correct": true
+      },
+      {
+        "text": "Middle FDP in zone II",
+        "correct": false
+      }
+    ],
+    "explanation": "Attrition against a scaphoid/trapezial spur in the carpal tunnel floor.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "ra"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Eaton-Littler **stage IV** thumb CMC arthritis means:",
+    "options": [
+      {
+        "text": "Osteophytes >2 mm without STT disease",
+        "correct": false
+      },
+      {
+        "text": "CMC disease plus STT (pantrapezial) involvement",
+        "correct": true
+      },
+      {
+        "text": "MCP hyperextension >30°",
+        "correct": false
+      },
+      {
+        "text": "Widened joint only",
+        "correct": false
+      }
+    ],
+    "explanation": "Stage IV → trapeziectomy (± LRTI/suspension) addresses both joints; CMC fusion or arthroplasty does not.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "oa"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "PIP arthritis: which finger is better **fused** than replaced?",
+    "options": [
+      {
+        "text": "Small — it needs flexion",
+        "correct": false
+      },
+      {
+        "text": "Ring — it needs lateral stability",
+        "correct": false
+      },
+      {
+        "text": "Middle — it has the worst bone stock",
+        "correct": false
+      },
+      {
+        "text": "Index — it needs lateral stability for pinch",
+        "correct": true
+      }
+    ],
+    "explanation": "Index needs stability, small needs flexion. Fusion angles cascade ~40° index to ~55° small.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "oa"
+    ]
+  }
+]

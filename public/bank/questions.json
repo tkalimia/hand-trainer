@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-07-21",
+  "updatedAt": "2026-12-03",
   "title": "Hand Surgery Trainer — Sample Bank",
   "topics": [
     {
@@ -32,6 +32,36 @@
       "name": "Soft Tissue",
       "order": 5,
       "color": "#7a4fbb"
+    },
+    {
+      "id": "congenital",
+      "name": "Congenital",
+      "order": 6,
+      "color": "#c0446b"
+    },
+    {
+      "id": "trauma-replant",
+      "name": "Mangled & Replant",
+      "order": 7,
+      "color": "#a33b2b"
+    },
+    {
+      "id": "brachial-plexus",
+      "name": "Brachial Plexus",
+      "order": 8,
+      "color": "#3b6fa3"
+    },
+    {
+      "id": "arthritis",
+      "name": "Arthritis",
+      "order": 9,
+      "color": "#6b5b95"
+    },
+    {
+      "id": "dupuytren-infection-tumor",
+      "name": "Dupuytren, Infection, Tumor",
+      "order": 10,
+      "color": "#4f7a6b"
     }
   ],
   "questions": [
@@ -130,6 +160,204 @@
       ]
     },
     {
+      "id": "flexor-tendon-3735b6",
+      "topic": "flexor-tendon",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "How many core strands allow **early active motion** after zone II flexor repair?",
+      "options": [
+        {
+          "text": "8 strands without epitendinous suture",
+          "correct": false
+        },
+        {
+          "text": "2 strands with a locking loop",
+          "correct": false
+        },
+        {
+          "text": "2 strands plus a running epitendinous suture",
+          "correct": false
+        },
+        {
+          "text": "4–6 strands plus an epitendinous suture",
+          "correct": true
+        }
+      ],
+      "explanation": "Repair strength scales with strands crossing the repair. Epitendinous suture adds strength and reduces gapping (>3 mm gapping → adhesions and rupture).",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "repair"
+      ]
+    },
+    {
+      "id": "flexor-tendon-10e362",
+      "topic": "flexor-tendon",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Which pulleys are critical to prevent bowstringing?",
+      "options": [
+        {
+          "text": "C1 and C3",
+          "correct": false
+        },
+        {
+          "text": "A3 and A5",
+          "correct": false
+        },
+        {
+          "text": "A2 and A4",
+          "correct": true
+        },
+        {
+          "text": "A1 and A3",
+          "correct": false
+        }
+      ],
+      "explanation": "A2 and A4 are the key annular pulleys; venting A4 or part of A2 to allow glide is acceptable.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "pulleys"
+      ]
+    },
+    {
+      "id": "flexor-tendon-5af757",
+      "topic": "flexor-tendon",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Leddy-Packer **type I** FDP avulsion. Timing of repair?",
+      "options": [
+        {
+          "text": "Up to 6 weeks — held at the PIP by the long vinculum",
+          "correct": false
+        },
+        {
+          "text": "Nonoperative — DIP fusion later",
+          "correct": false
+        },
+        {
+          "text": "Urgent ORIF of a large fragment at A4",
+          "correct": false
+        },
+        {
+          "text": "Within ~7–10 days — tendon retracted to the palm with vincula torn",
+          "correct": true
+        }
+      ],
+      "explanation": "Type I loses blood supply from both vincula, so the tendon softens and shortens quickly. Type II (at PIP) can wait longer; type III has a large fragment at A4.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "jersey-finger"
+      ]
+    },
+    {
+      "id": "flexor-tendon-8245eb",
+      "topic": "flexor-tendon",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "A patient can't fully flex the adjacent fingers after FDP repair. Most likely cause?",
+      "options": [
+        {
+          "text": "Lumbrical plus finger",
+          "correct": false
+        },
+        {
+          "text": "A2 pulley rupture",
+          "correct": false
+        },
+        {
+          "text": "Quadriga — FDP advanced too far (>1 cm)",
+          "correct": true
+        },
+        {
+          "text": "Repair rupture",
+          "correct": false
+        }
+      ],
+      "explanation": "Index-sparing common FDP muscle belly: shortening one FDP limits excursion of the neighbours.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "complications"
+      ]
+    },
+    {
+      "id": "flexor-tendon-8af648",
+      "topic": "flexor-tendon",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "**Elson test**: which finding means the central slip is ruptured?",
+      "options": [
+        {
+          "text": "Floppy DIP during resisted PIP extension",
+          "correct": false
+        },
+        {
+          "text": "Inability to flex the DIP with PIP blocked",
+          "correct": false
+        },
+        {
+          "text": "PIP hyperextension with DIP flexion",
+          "correct": false
+        },
+        {
+          "text": "Rigid DIP extension during resisted PIP extension from 90°",
+          "correct": true
+        }
+      ],
+      "explanation": "With the central slip gone, the lateral bands carry the extension force to the DIP, making it rigid. Splint PIP straight, DIP free.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "extensor"
+      ]
+    },
+    {
+      "id": "flexor-tendon-d3cda5",
+      "topic": "flexor-tendon",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Zone V extensor laceration over the MCP after a punch. Organism and management?",
+      "options": [
+        {
+          "text": "Pasteurella — splint and oral cephalexin",
+          "correct": false
+        },
+        {
+          "text": "Aeromonas — ciprofloxacin only",
+          "correct": false
+        },
+        {
+          "text": "Staph aureus — primary repair in clinic",
+          "correct": false
+        },
+        {
+          "text": "Eikenella corrodens — explore and wash out, amoxicillin-clavulanate",
+          "correct": true
+        }
+      ],
+      "explanation": "A fight bite is a joint penetration until proven otherwise.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "extensor"
+      ]
+    },
+    {
       "id": "nv-001",
       "topic": "nerve",
       "type": "mcq",
@@ -207,6 +435,151 @@
       ]
     },
     {
+      "id": "nerve-3a22fd",
+      "topic": "nerve",
+      "type": "read",
+      "stem": "## Sunderland & Seddon\n\n| Seddon | Sunderland | Damaged | Tinel advances | Recovery |\n| --- | --- | --- | --- | --- |\n| Neurapraxia | I | Myelin | No | Full |\n| Axonotmesis | II | + axon | Yes | Full |\n| Axonotmesis | III | + endoneurium | Yes | Incomplete |\n| Axonotmesis | IV | + perineurium | No | Surgery |\n| Neurotmesis | V | All | No | Surgery |\n\nRegeneration ~**1 mm/day**; motor end plates degrade after ~**12–18 months**.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "injury"
+      ]
+    },
+    {
+      "id": "nerve-e92d40",
+      "topic": "nerve",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Patient can't make an **OK sign**; sensation is normal. Nerve, and usual first step?",
+      "options": [
+        {
+          "text": "Median at the carpal tunnel — release",
+          "correct": false
+        },
+        {
+          "text": "Ulnar at the elbow — transposition",
+          "correct": false
+        },
+        {
+          "text": "PIN — exploration at the arcade of Fröhse",
+          "correct": false
+        },
+        {
+          "text": "Anterior interosseous nerve — observe (consider neuralgic amyotrophy)",
+          "correct": true
+        }
+      ],
+      "explanation": "AIN supplies FPL, index FDP and PQ and has no cutaneous branch. Spontaneous AIN palsy is often Parsonage-Turner; observe before surgery.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "compression"
+      ]
+    },
+    {
+      "id": "nerve-94859a",
+      "topic": "nerve",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Numbness over the **dorsal ulnar hand** localizes ulnar compression to where?",
+      "options": [
+        {
+          "text": "Guyon's canal",
+          "correct": false
+        },
+        {
+          "text": "The elbow (cubital tunnel)",
+          "correct": true
+        },
+        {
+          "text": "The hook of hamate",
+          "correct": false
+        },
+        {
+          "text": "The distal forearm only",
+          "correct": false
+        }
+      ],
+      "explanation": "The dorsal ulnar cutaneous branch leaves ~5 cm proximal to the wrist, so it is spared in Guyon's canal compression.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "compression"
+      ]
+    },
+    {
+      "id": "nerve-7640af",
+      "topic": "nerve",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "High radial nerve palsy: standard transfer for wrist extension?",
+      "options": [
+        {
+          "text": "PL → ECU",
+          "correct": false
+        },
+        {
+          "text": "Pronator teres → ECRB",
+          "correct": true
+        },
+        {
+          "text": "FDS ring → ECRB",
+          "correct": false
+        },
+        {
+          "text": "FCU → ECRL",
+          "correct": false
+        }
+      ],
+      "explanation": "PT → ECRB (centrally placed wrist extensor). Fingers: FCR or FCU → EDC. Thumb: PL → rerouted EPL.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "transfers"
+      ]
+    },
+    {
+      "id": "nerve-c7fdd6",
+      "topic": "nerve",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Approximate **excursion** of the finger flexors, finger extensors and wrist flexors?",
+      "options": [
+        {
+          "text": "70 mm, 33 mm, 50 mm",
+          "correct": false
+        },
+        {
+          "text": "50 mm, 70 mm, 33 mm",
+          "correct": false
+        },
+        {
+          "text": "33 mm, 50 mm, 70 mm",
+          "correct": false
+        },
+        {
+          "text": "70 mm, 50 mm, 33 mm",
+          "correct": true
+        }
+      ],
+      "explanation": "'3-5-7': wrist 33, extensors 50, flexors 70 mm. Match excursion when choosing a donor.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "transfers"
+      ]
+    },
+    {
       "id": "fx-001",
       "topic": "fracture",
       "type": "mcq",
@@ -277,6 +650,217 @@
       "tags": [
         "scaphoid",
         "avn"
+      ]
+    },
+    {
+      "id": "fracture-84fd59",
+      "topic": "fracture",
+      "type": "read",
+      "stem": "## Distal radius — '11-22-11'\n\n- Normal: inclination **22°**, height **11 mm**, volar tilt **11°**.\n- Acceptable: dorsal tilt <10°, shortening <3–5 mm, step-off **<2 mm**.\n- **LaFontaine** instability: dorsal comminution, >20° dorsal angulation, intra-articular, ulnar fracture, age >60.\n- Elderly: **WRIST** and **CROSSFIRE** (≥60) — casting ≈ fixation for 1-year function.\n- **EPL rupture** after undisplaced fractures (3–8 wk) → EIP to EPL.\n- Progressive median symptoms after reduction → **acute CTS, release now.**",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "distal-radius"
+      ]
+    },
+    {
+      "id": "fracture-5daadc",
+      "topic": "fracture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "70-year-old, low demand, dorsally angulated distal radius fracture. What do WRIST and CROSSFIRE show?",
+      "options": [
+        {
+          "text": "Volar plating gives clearly better function",
+          "correct": false
+        },
+        {
+          "text": "Casting and fixation give similar 1-year patient-reported function",
+          "correct": true
+        },
+        {
+          "text": "Casting has higher rates of malunion-related surgery than plating",
+          "correct": false
+        },
+        {
+          "text": "External fixation is superior to casting",
+          "correct": false
+        }
+      ],
+      "explanation": "Radiographs are worse after casting, but function at 1 year is similar in patients ≥60.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "distal-radius"
+      ]
+    },
+    {
+      "id": "fracture-bcd176",
+      "topic": "fracture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Five weeks after an **undisplaced** distal radius fracture, the patient can't extend the thumb IP joint. Best treatment?",
+      "options": [
+        {
+          "text": "Splinting in extension for 6 weeks",
+          "correct": false
+        },
+        {
+          "text": "EIP to EPL transfer",
+          "correct": true
+        },
+        {
+          "text": "Re-fixation of the fracture",
+          "correct": false
+        },
+        {
+          "text": "Primary end-to-end EPL repair",
+          "correct": false
+        }
+      ],
+      "explanation": "Attritional EPL rupture at Lister's tubercle leaves frayed ends that can't be repaired directly; EIP → EPL is the standard transfer.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "distal-radius"
+      ]
+    },
+    {
+      "id": "fracture-4d88cb",
+      "topic": "fracture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "In SLAC and SNAC wrists, which articulation is **spared**, making PRC and four-corner fusion possible?",
+      "options": [
+        {
+          "text": "Scaphotrapeziotrapezoid joint",
+          "correct": false
+        },
+        {
+          "text": "Radioscaphoid joint",
+          "correct": false
+        },
+        {
+          "text": "Capitolunate joint",
+          "correct": false
+        },
+        {
+          "text": "Radiolunate joint",
+          "correct": true
+        }
+      ],
+      "explanation": "The spherical lunate fossa stays preserved. SLAC: I styloid → II radioscaphoid → III capitolunate.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "carpus"
+      ]
+    },
+    {
+      "id": "fracture-e9db22",
+      "topic": "fracture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Why is the scaphoid **proximal pole** prone to AVN?",
+      "options": [
+        {
+          "text": "It has no ligamentous attachments",
+          "correct": false
+        },
+        {
+          "text": "It is supplied only by the anterior interosseous artery",
+          "correct": false
+        },
+        {
+          "text": "Blood supply is retrograde from the dorsal ridge (distal to proximal)",
+          "correct": true
+        },
+        {
+          "text": "It is entirely intra-articular with no vessels",
+          "correct": false
+        }
+      ],
+      "explanation": "The dorsal carpal branch of the radial artery enters the dorsal ridge and flows retrograde, so proximal fragments lose supply.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "scaphoid"
+      ]
+    },
+    {
+      "id": "fracture-fe0fce",
+      "topic": "fracture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Perilunate dislocation with numb median-nerve fingers. Timing?",
+      "options": [
+        {
+          "text": "Closed reduction and cast for 6 weeks",
+          "correct": false
+        },
+        {
+          "text": "Emergent reduction, then open ligament repair with carpal tunnel release",
+          "correct": true
+        },
+        {
+          "text": "Splint and repair electively within 2 weeks",
+          "correct": false
+        },
+        {
+          "text": "MRI first to grade the SL ligament",
+          "correct": false
+        }
+      ],
+      "explanation": "Median compression from a displaced lunate is an emergency. Mayfield I SL → II capitolunate → III LT → IV lunate dislocates volarly.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "carpus"
+      ]
+    },
+    {
+      "id": "fracture-029e64",
+      "topic": "fracture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Acceptable angulation for a **small-finger metacarpal neck** fracture, and accepted malrotation?",
+      "options": [
+        {
+          "text": "Up to 15°; up to 10° malrotation",
+          "correct": false
+        },
+        {
+          "text": "Up to 30°; up to 5° malrotation",
+          "correct": false
+        },
+        {
+          "text": "Any angulation; no malrotation",
+          "correct": false
+        },
+        {
+          "text": "Up to ~50–70°; no malrotation",
+          "correct": true
+        }
+      ],
+      "explanation": "Ring/small CMC mobility compensates angulation (index/middle only 10–15°). Rotation is never acceptable — check the cascade in flexion.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "metacarpal"
       ]
     },
     {
@@ -376,6 +960,847 @@
       "tags": [
         "trigger-finger",
         "pulley"
+      ]
+    },
+    {
+      "id": "congenital-e235d7",
+      "topic": "congenital",
+      "type": "read",
+      "stem": "## Radial longitudinal deficiency\n\n**Hook:** hand falls off the radial side of a short forearm; the thumb is usually missing too.\n\n**Associations:** VACTERL · Holt-Oram (cardiac) · TAR (thrombocytopenia, *thumb present*) · Fanconi anemia (chromosomal breakage test).\n\n**Work-up:** echo, renal US, spine films, CBC.\n\n**Bayne & Klug (+James):** N normal radius, thumb hypoplasia · 0 carpal only · 1 short distal radius · 2 hypoplastic radius · 3 partial absence · 4 total absence (most common).\n\n**Sequence:** stretch/distraction → centralization/radialization (6–12 mo) → pollicization.\n\n**Recall:** elbow first, wrist second, thumb third.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "rld"
+      ]
+    },
+    {
+      "id": "congenital-c9bcd8",
+      "topic": "congenital",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Infant with an **absent radius but a present thumb**. Which blood test matters most?",
+      "options": [
+        {
+          "text": "Serum calcium",
+          "correct": false
+        },
+        {
+          "text": "Hemoglobin electrophoresis",
+          "correct": false
+        },
+        {
+          "text": "Chromosomal breakage test",
+          "correct": false
+        },
+        {
+          "text": "Platelet count (TAR syndrome)",
+          "correct": true
+        }
+      ],
+      "explanation": "**TAR** = thrombocytopenia–absent radius, and the thumb is characteristically **present**. Fanconi anemia (breakage test) is the other haematological association, but the present thumb points to TAR.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "rld"
+      ]
+    },
+    {
+      "id": "congenital-b615cd",
+      "topic": "congenital",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Radial club hand, thumb absent, **normal CBC** today. Which test must still be ordered?",
+      "options": [
+        {
+          "text": "None — normal CBC excludes marrow disease",
+          "correct": false
+        },
+        {
+          "text": "Karyotype for trisomy 18 only",
+          "correct": false
+        },
+        {
+          "text": "Chromosomal breakage test (DEB/MMC) for Fanconi anemia",
+          "correct": true
+        },
+        {
+          "text": "Platelet function assay",
+          "correct": false
+        }
+      ],
+      "explanation": "Fanconi anemia marrow failure usually appears **years later** (around age 6–8), so a normal CBC does not exclude it. Get the breakage test, plus echo, renal US and spine films.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "rld"
+      ]
+    },
+    {
+      "id": "congenital-79fc03",
+      "topic": "congenital",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Which finding is the strongest contraindication to **centralization** in radial longitudinal deficiency?",
+      "options": [
+        {
+          "text": "Age under 1 year",
+          "correct": false
+        },
+        {
+          "text": "Bayne type 4 deficiency",
+          "correct": false
+        },
+        {
+          "text": "Absent elbow flexion",
+          "correct": true
+        },
+        {
+          "text": "Associated thumb aplasia",
+          "correct": false
+        }
+      ],
+      "explanation": "Without elbow flexion the radially deviated hand is the child's only route to the mouth. Other contraindications: mild deformity with good function, adapted adult, medically unfit.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "rld"
+      ]
+    },
+    {
+      "id": "congenital-688dfb",
+      "topic": "congenital",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Blauth thumb hypoplasia: what separates **IIIA** from **IIIB**?",
+      "options": [
+        {
+          "text": "Width of the first web space",
+          "correct": false
+        },
+        {
+          "text": "Stability of the CMC joint",
+          "correct": true
+        },
+        {
+          "text": "Presence of thenar muscles",
+          "correct": false
+        },
+        {
+          "text": "Presence of the FPL",
+          "correct": false
+        }
+      ],
+      "explanation": "IIIA = stable CMC → reconstruct. IIIB = unstable CMC → **pollicize** (as for IV and V).",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "thumb-hypoplasia"
+      ]
+    },
+    {
+      "id": "congenital-d99597",
+      "topic": "congenital",
+      "type": "read",
+      "stem": "## Blauth (modified Manske) thumb hypoplasia\n\n| Type | Findings | Treatment |\n| --- | --- | --- |\n| I | Small, all parts | None |\n| II | Tight web, UCL laxity, thenar hypoplasia | Web deepening, UCL, opponensplasty |\n| IIIA | + extrinsic anomalies, **stable** CMC | Reconstruct |\n| IIIB | + extrinsic anomalies, **unstable** CMC | Pollicize |\n| IV | Floating thumb | Pollicize |\n| V | Absent | Pollicize |",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "thumb-hypoplasia"
+      ]
+    },
+    {
+      "id": "congenital-295557",
+      "topic": "congenital",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Which Wassel radial polydactyly type is **most common**?",
+      "options": [
+        {
+          "text": "Type VII (triphalangeal component)",
+          "correct": false
+        },
+        {
+          "text": "Type II (duplicated distal phalanx)",
+          "correct": false
+        },
+        {
+          "text": "Type IV (duplicated proximal phalanx)",
+          "correct": true
+        },
+        {
+          "text": "Type VI (duplicated metacarpal)",
+          "correct": false
+        }
+      ],
+      "explanation": "Wassel IV is the most common. Reconstruct rather than amputate: keep the ulnar thumb, transfer the RCL and APB insertion from the excised radial thumb.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "polydactyly"
+      ]
+    },
+    {
+      "id": "congenital-955d96",
+      "topic": "congenital",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Why are **border-digit** syndactylies (thumb–index, ring–small) released early?",
+      "options": [
+        {
+          "text": "They have a higher rate of shared nail fold",
+          "correct": false
+        },
+        {
+          "text": "Neurovascular anatomy is simpler",
+          "correct": false
+        },
+        {
+          "text": "Unequal digit lengths cause progressive angular and rotational deformity",
+          "correct": true
+        },
+        {
+          "text": "Skin grafts take better in infancy",
+          "correct": false
+        }
+      ],
+      "explanation": "Length mismatch tethers growth. Release around 6 months; never release both sides of one finger at once (vascular risk).",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "syndactyly"
+      ]
+    },
+    {
+      "id": "trauma-replant-5522a6",
+      "topic": "trauma-replant",
+      "type": "read",
+      "stem": "## Mangled upper extremity\n\n**Hook:** a five-system crash — bone, vessel, nerve, tendon/muscle, skin. Three or more = mangled.\n\n- Life before limb (ATLS).\n- **MESS:** skeletal energy 1–4, ischemia 1–3 (×2 if >6 h), shock 0–2, age 0–2. ≥7 historically → amputation — **built on lower limbs, unreliable in the arm.**\n- Order: debride → bone (shorten freely) → artery → vein → nerve → tendon/muscle → cover. Shunt first if ischemia is long.\n- Early definitive cover (Godina). Fasciotomy after long ischemia.\n\n**Recall:** bone gives a platform, vessel gives a future, nerve gives a reason.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "mangled"
+      ]
+    },
+    {
+      "id": "trauma-replant-de942b",
+      "topic": "trauma-replant",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Why is the MESS score a poor decision tool in the **upper** extremity?",
+      "options": [
+        {
+          "text": "It requires angiography",
+          "correct": false
+        },
+        {
+          "text": "It ignores ischemia time",
+          "correct": false
+        },
+        {
+          "text": "It was derived from lower-limb data and predicts upper-limb outcome poorly",
+          "correct": true
+        },
+        {
+          "text": "It double-counts age",
+          "correct": false
+        }
+      ],
+      "explanation": "MESS was validated in lower-limb trauma. In the arm, salvage is favoured more strongly because prostheses are poor and even a sensate helper hand beats a hook.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "mangled"
+      ]
+    },
+    {
+      "id": "trauma-replant-806ece",
+      "topic": "trauma-replant",
+      "type": "mcq",
+      "difficulty": "hard",
+      "stem": "A mangled forearm with **8 hours of warm ischemia**. What comes first after debridement?",
+      "options": [
+        {
+          "text": "Primary nerve repair",
+          "correct": false
+        },
+        {
+          "text": "Plate fixation of radius and ulna",
+          "correct": false
+        },
+        {
+          "text": "A temporary vascular shunt",
+          "correct": true
+        },
+        {
+          "text": "Definitive flap coverage",
+          "correct": false
+        }
+      ],
+      "explanation": "With prolonged ischemia, restore flow with a shunt **before** spending time on skeletal fixation, then proceed bone → definitive artery → vein → nerve → tendon → cover.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "mangled"
+      ]
+    },
+    {
+      "id": "trauma-replant-121988",
+      "topic": "trauma-replant",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Which is a **relative contraindication** to replantation?",
+      "options": [
+        {
+          "text": "Any level in a child",
+          "correct": false
+        },
+        {
+          "text": "Thumb amputation",
+          "correct": false
+        },
+        {
+          "text": "Multiple digits",
+          "correct": false
+        },
+        {
+          "text": "Single digit amputated in zone II (proximal to FDS insertion) in an adult",
+          "correct": true
+        }
+      ],
+      "explanation": "Single-digit zone II replants in adults give stiff, poorly functioning fingers. Thumb, multiple digits, palm/wrist/forearm, children and zone I single digits are strong indications.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "replant"
+      ]
+    },
+    {
+      "id": "trauma-replant-d6512d",
+      "topic": "trauma-replant",
+      "type": "read",
+      "stem": "## Replantation quick facts\n\n- Ischemia (approx.): **digit 12 h warm / 24 h cold**; **major 6 h warm / 12 h cold**.\n- Transport: saline-moist gauze → bag → on ice, never directly on ice.\n- Digit order (one common sequence): bone → extensor → flexor → artery → nerve → vein → skin; ~2 veins per artery.\n- **Arterial** failure: white, cold, no refill → back to OR.\n- **Venous** failure: blue, congested, brisk refill → leeches + *Aeromonas* prophylaxis.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "replant"
+      ]
+    },
+    {
+      "id": "trauma-replant-e9b9d6",
+      "topic": "trauma-replant",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Leech therapy for venous congestion requires prophylaxis against which organism?",
+      "options": [
+        {
+          "text": "Pseudomonas aeruginosa",
+          "correct": false
+        },
+        {
+          "text": "Aeromonas hydrophila",
+          "correct": true
+        },
+        {
+          "text": "Eikenella corrodens",
+          "correct": false
+        },
+        {
+          "text": "Pasteurella multocida",
+          "correct": false
+        }
+      ],
+      "explanation": "*Aeromonas* lives in the leech gut. Cover with ciprofloxacin or TMP-SMX.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "replant"
+      ]
+    },
+    {
+      "id": "brachial-plexus-aa8db6",
+      "topic": "brachial-plexus",
+      "type": "read",
+      "stem": "## Brachial plexus essentials\n\n**Randy Travis Drinks Cold Beer** — roots, trunks, divisions, cords, branches.\n\n**Preganglionic signs:** Horner's · winged scapula · rhomboid weakness · elevated hemidiaphragm · pseudomeningocele · **normal SNAPs in a numb limb**.\n\n**Priorities:** elbow flexion → shoulder → hand sensation.\n\n**Transfers:** Oberlin (ulnar fascicle → biceps) ± median → brachialis · spinal accessory → suprascapular · triceps long head → axillary · intercostals → MC · FFMT (gracilis).\n\n**Recall:** numb arm, good SNAP — bad news.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "overview"
+      ]
+    },
+    {
+      "id": "brachial-plexus-c47b0e",
+      "topic": "brachial-plexus",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Flail, anesthetic arm with **normal sensory nerve action potentials**. Meaning?",
+      "options": [
+        {
+          "text": "Neurapraxia, likely to recover in weeks",
+          "correct": false
+        },
+        {
+          "text": "Postganglionic injury with good recovery potential",
+          "correct": false
+        },
+        {
+          "text": "Preganglionic root avulsion — poor prognosis for direct repair",
+          "correct": true
+        },
+        {
+          "text": "Conversion disorder",
+          "correct": false
+        }
+      ],
+      "explanation": "The dorsal root ganglion is intact distal to the lesion, so SNAPs persist. Plan nerve transfers.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "brachial-plexus-3ffba9",
+      "topic": "brachial-plexus",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Upper trunk injury: classic transfers to restore **shoulder abduction**?",
+      "options": [
+        {
+          "text": "Oberlin transfer",
+          "correct": false
+        },
+        {
+          "text": "Phrenic → median",
+          "correct": false
+        },
+        {
+          "text": "Spinal accessory → suprascapular plus triceps branch → axillary",
+          "correct": true
+        },
+        {
+          "text": "Intercostals → musculocutaneous",
+          "correct": false
+        }
+      ],
+      "explanation": "Dual reinnervation of supraspinatus and deltoid gives the best abduction. Oberlin restores elbow flexion.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "transfers"
+      ]
+    },
+    {
+      "id": "brachial-plexus-63a1f1",
+      "topic": "brachial-plexus",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Closed traction plexus injury with no recovery. When should surgery happen?",
+      "options": [
+        {
+          "text": "Immediately within 72 hours",
+          "correct": false
+        },
+        {
+          "text": "Only after 2 years",
+          "correct": false
+        },
+        {
+          "text": "By about 3–6 months",
+          "correct": true
+        },
+        {
+          "text": "After 12 months of observation",
+          "correct": false
+        }
+      ],
+      "explanation": "Wait ~3 months for spontaneous recovery, but operate before the end-plate clock runs out. Open sharp injuries are explored early.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "timing"
+      ]
+    },
+    {
+      "id": "arthritis-00c698",
+      "topic": "arthritis",
+      "type": "read",
+      "stem": "## Rheumatoid hand\n\n**Hook:** carpus slides **ulnar and volar**, metacarpals swing **radial**, fingers drift **ulnar** — the zig-zag.\n\n- **Vaughan-Jackson:** caput ulnae → extensor ruptures ulnar to radial (EDM first).\n- **Mannerfelt-Norman:** FPL over a scaphoid spur — commonest flexor rupture.\n- Can't extend fingers: rupture vs MCP subluxation vs PIN compression (tenodesis test).\n- Nalebuff thumb: I boutonnière (most common), III swan neck.\n- Proximal before distal; prophylactic tenosynovectomy before ruptures.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "ra"
+      ]
+    },
+    {
+      "id": "arthritis-97df4b",
+      "topic": "arthritis",
+      "type": "multi",
+      "difficulty": "hard",
+      "stem": "RA patient suddenly can't extend the ring and small fingers. Select **all** possible causes.",
+      "options": [
+        {
+          "text": "Ulnar nerve compression at Guyon's canal",
+          "correct": false
+        },
+        {
+          "text": "Extensor tendon subluxation at the MCP",
+          "correct": true
+        },
+        {
+          "text": "Trigger finger",
+          "correct": false
+        },
+        {
+          "text": "Extensor tendon rupture (Vaughan-Jackson)",
+          "correct": true
+        },
+        {
+          "text": "PIN compression from elbow synovitis",
+          "correct": true
+        }
+      ],
+      "explanation": "Tenodesis test: if fingers extend with passive wrist flexion, the tendons are intact (PIN palsy or subluxation).",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "ra"
+      ]
+    },
+    {
+      "id": "arthritis-d54cef",
+      "topic": "arthritis",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Commonest **flexor** tendon rupture in rheumatoid arthritis?",
+      "options": [
+        {
+          "text": "Small FDS at the A1 pulley",
+          "correct": false
+        },
+        {
+          "text": "Index FDP at the hook of hamate",
+          "correct": false
+        },
+        {
+          "text": "FPL over a scaphoid osteophyte (Mannerfelt-Norman)",
+          "correct": true
+        },
+        {
+          "text": "Middle FDP in zone II",
+          "correct": false
+        }
+      ],
+      "explanation": "Attrition against a scaphoid/trapezial spur in the carpal tunnel floor.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "ra"
+      ]
+    },
+    {
+      "id": "arthritis-89ba91",
+      "topic": "arthritis",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Eaton-Littler **stage IV** thumb CMC arthritis means:",
+      "options": [
+        {
+          "text": "Osteophytes >2 mm without STT disease",
+          "correct": false
+        },
+        {
+          "text": "CMC disease plus STT (pantrapezial) involvement",
+          "correct": true
+        },
+        {
+          "text": "MCP hyperextension >30°",
+          "correct": false
+        },
+        {
+          "text": "Widened joint only",
+          "correct": false
+        }
+      ],
+      "explanation": "Stage IV → trapeziectomy (± LRTI/suspension) addresses both joints; CMC fusion or arthroplasty does not.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "oa"
+      ]
+    },
+    {
+      "id": "arthritis-51a452",
+      "topic": "arthritis",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "PIP arthritis: which finger is better **fused** than replaced?",
+      "options": [
+        {
+          "text": "Small — it needs flexion",
+          "correct": false
+        },
+        {
+          "text": "Ring — it needs lateral stability",
+          "correct": false
+        },
+        {
+          "text": "Middle — it has the worst bone stock",
+          "correct": false
+        },
+        {
+          "text": "Index — it needs lateral stability for pinch",
+          "correct": true
+        }
+      ],
+      "explanation": "Index needs stability, small needs flexion. Fusion angles cascade ~40° index to ~55° small.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "oa"
+      ]
+    },
+    {
+      "id": "dupuytren-infection-tumor-d2412d",
+      "topic": "dupuytren-infection-tumor",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Which Dupuytren cord puts the digital nerve at **highest risk**?",
+      "options": [
+        {
+          "text": "Central cord",
+          "correct": false
+        },
+        {
+          "text": "Pretendinous cord",
+          "correct": false
+        },
+        {
+          "text": "Spiral cord",
+          "correct": true
+        },
+        {
+          "text": "Natatory cord",
+          "correct": false
+        }
+      ],
+      "explanation": "Spiral cord (pretendinous band + spiral band + lateral digital sheet + Grayson's) displaces the NV bundle **central and superficial**. Cleland's ligament is not involved.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "dupuytren"
+      ]
+    },
+    {
+      "id": "dupuytren-infection-tumor-17c7a4",
+      "topic": "dupuytren-infection-tumor",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Most sensitive Kanavel sign of flexor tenosynovitis?",
+      "options": [
+        {
+          "text": "Tenderness along the sheath",
+          "correct": false
+        },
+        {
+          "text": "Flexed resting posture",
+          "correct": false
+        },
+        {
+          "text": "Fusiform swelling",
+          "correct": false
+        },
+        {
+          "text": "Pain on passive extension",
+          "correct": true
+        }
+      ],
+      "explanation": "Treat with urgent sheath irrigation and IV antibiotics.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "infection"
+      ]
+    },
+    {
+      "id": "dupuytren-infection-tumor-a828ab",
+      "topic": "dupuytren-infection-tumor",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Painful **herpetic whitlow** in a nurse. Management?",
+      "options": [
+        {
+          "text": "Incision and drainage",
+          "correct": false
+        },
+        {
+          "text": "Fishmouth incision",
+          "correct": false
+        },
+        {
+          "text": "IV flucloxacillin",
+          "correct": false
+        },
+        {
+          "text": "Antivirals and no incision",
+          "correct": true
+        }
+      ],
+      "explanation": "Incising risks bacterial superinfection and viral spread.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "infection"
+      ]
+    },
+    {
+      "id": "dupuytren-infection-tumor-8e4b56",
+      "topic": "dupuytren-infection-tumor",
+      "type": "mcq",
+      "difficulty": "easy",
+      "stem": "Subungual blue spot, severe pinpoint pain and cold intolerance. Diagnosis?",
+      "options": [
+        {
+          "text": "Enchondroma",
+          "correct": false
+        },
+        {
+          "text": "Mucous cyst",
+          "correct": false
+        },
+        {
+          "text": "Glomus tumor",
+          "correct": true
+        },
+        {
+          "text": "Subungual melanoma",
+          "correct": false
+        }
+      ],
+      "explanation": "Triad: pain, cold intolerance, point tenderness (Love pin test). MRI; excise through the nail bed.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "tumor"
+      ]
+    },
+    {
+      "id": "dupuytren-infection-tumor-fbdf17",
+      "topic": "dupuytren-infection-tumor",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Multiple enchondromas **plus** soft-tissue hemangiomas:",
+      "options": [
+        {
+          "text": "Gorlin syndrome",
+          "correct": false
+        },
+        {
+          "text": "Maffucci syndrome",
+          "correct": true
+        },
+        {
+          "text": "Ollier disease",
+          "correct": false
+        },
+        {
+          "text": "Proteus syndrome",
+          "correct": false
+        }
+      ],
+      "explanation": "Ollier = enchondromas alone. Maffucci adds hemangiomas and a higher chondrosarcoma risk.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "tumor"
+      ]
+    },
+    {
+      "id": "dupuytren-infection-tumor-333a27",
+      "topic": "dupuytren-infection-tumor",
+      "type": "mcq",
+      "difficulty": "medium",
+      "stem": "Fish-tank owner with indolent tenosynovitis. Culture at what temperature?",
+      "options": [
+        {
+          "text": "37 °C for Staphylococcus",
+          "correct": false
+        },
+        {
+          "text": "Room temperature for Sporothrix only",
+          "correct": false
+        },
+        {
+          "text": "30–32 °C for Mycobacterium marinum",
+          "correct": true
+        },
+        {
+          "text": "42 °C for Campylobacter",
+          "correct": false
+        }
+      ],
+      "explanation": "*M. marinum* grows best at lower temperatures; treat with a long multidrug course.",
+      "references": [
+        "Green's Operative Hand Surgery, 8e"
+      ],
+      "tags": [
+        "boards-pack",
+        "infection"
       ]
     }
   ]

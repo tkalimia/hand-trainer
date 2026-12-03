@@ -69,5 +69,202 @@
       "scaphoid",
       "avn"
     ]
+  },
+  {
+    "type": "read",
+    "stem": "## Distal radius — '11-22-11'\n\n- Normal: inclination **22°**, height **11 mm**, volar tilt **11°**.\n- Acceptable: dorsal tilt <10°, shortening <3–5 mm, step-off **<2 mm**.\n- **LaFontaine** instability: dorsal comminution, >20° dorsal angulation, intra-articular, ulnar fracture, age >60.\n- Elderly: **WRIST** and **CROSSFIRE** (≥60) — casting ≈ fixation for 1-year function.\n- **EPL rupture** after undisplaced fractures (3–8 wk) → EIP to EPL.\n- Progressive median symptoms after reduction → **acute CTS, release now.**",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "distal-radius"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "70-year-old, low demand, dorsally angulated distal radius fracture. What do WRIST and CROSSFIRE show?",
+    "options": [
+      {
+        "text": "Volar plating gives clearly better function",
+        "correct": false
+      },
+      {
+        "text": "Casting and fixation give similar 1-year patient-reported function",
+        "correct": true
+      },
+      {
+        "text": "Casting has higher rates of malunion-related surgery than plating",
+        "correct": false
+      },
+      {
+        "text": "External fixation is superior to casting",
+        "correct": false
+      }
+    ],
+    "explanation": "Radiographs are worse after casting, but function at 1 year is similar in patients ≥60.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "distal-radius"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Five weeks after an **undisplaced** distal radius fracture, the patient can't extend the thumb IP joint. Best treatment?",
+    "options": [
+      {
+        "text": "Splinting in extension for 6 weeks",
+        "correct": false
+      },
+      {
+        "text": "EIP to EPL transfer",
+        "correct": true
+      },
+      {
+        "text": "Re-fixation of the fracture",
+        "correct": false
+      },
+      {
+        "text": "Primary end-to-end EPL repair",
+        "correct": false
+      }
+    ],
+    "explanation": "Attritional EPL rupture at Lister's tubercle leaves frayed ends that can't be repaired directly; EIP → EPL is the standard transfer.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "distal-radius"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "In SLAC and SNAC wrists, which articulation is **spared**, making PRC and four-corner fusion possible?",
+    "options": [
+      {
+        "text": "Scaphotrapeziotrapezoid joint",
+        "correct": false
+      },
+      {
+        "text": "Radioscaphoid joint",
+        "correct": false
+      },
+      {
+        "text": "Capitolunate joint",
+        "correct": false
+      },
+      {
+        "text": "Radiolunate joint",
+        "correct": true
+      }
+    ],
+    "explanation": "The spherical lunate fossa stays preserved. SLAC: I styloid → II radioscaphoid → III capitolunate.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "carpus"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Why is the scaphoid **proximal pole** prone to AVN?",
+    "options": [
+      {
+        "text": "It has no ligamentous attachments",
+        "correct": false
+      },
+      {
+        "text": "It is supplied only by the anterior interosseous artery",
+        "correct": false
+      },
+      {
+        "text": "Blood supply is retrograde from the dorsal ridge (distal to proximal)",
+        "correct": true
+      },
+      {
+        "text": "It is entirely intra-articular with no vessels",
+        "correct": false
+      }
+    ],
+    "explanation": "The dorsal carpal branch of the radial artery enters the dorsal ridge and flows retrograde, so proximal fragments lose supply.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "scaphoid"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Perilunate dislocation with numb median-nerve fingers. Timing?",
+    "options": [
+      {
+        "text": "Closed reduction and cast for 6 weeks",
+        "correct": false
+      },
+      {
+        "text": "Emergent reduction, then open ligament repair with carpal tunnel release",
+        "correct": true
+      },
+      {
+        "text": "Splint and repair electively within 2 weeks",
+        "correct": false
+      },
+      {
+        "text": "MRI first to grade the SL ligament",
+        "correct": false
+      }
+    ],
+    "explanation": "Median compression from a displaced lunate is an emergency. Mayfield I SL → II capitolunate → III LT → IV lunate dislocates volarly.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "carpus"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Acceptable angulation for a **small-finger metacarpal neck** fracture, and accepted malrotation?",
+    "options": [
+      {
+        "text": "Up to 15°; up to 10° malrotation",
+        "correct": false
+      },
+      {
+        "text": "Up to 30°; up to 5° malrotation",
+        "correct": false
+      },
+      {
+        "text": "Any angulation; no malrotation",
+        "correct": false
+      },
+      {
+        "text": "Up to ~50–70°; no malrotation",
+        "correct": true
+      }
+    ],
+    "explanation": "Ring/small CMC mobility compensates angulation (index/middle only 10–15°). Rotation is never acceptable — check the cascade in flexion.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "metacarpal"
+    ]
   }
 ]

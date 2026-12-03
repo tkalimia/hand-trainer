@@ -73,5 +73,140 @@
       "radial",
       "palsy"
     ]
+  },
+  {
+    "type": "read",
+    "stem": "## Sunderland & Seddon\n\n| Seddon | Sunderland | Damaged | Tinel advances | Recovery |\n| --- | --- | --- | --- | --- |\n| Neurapraxia | I | Myelin | No | Full |\n| Axonotmesis | II | + axon | Yes | Full |\n| Axonotmesis | III | + endoneurium | Yes | Incomplete |\n| Axonotmesis | IV | + perineurium | No | Surgery |\n| Neurotmesis | V | All | No | Surgery |\n\nRegeneration ~**1 mm/day**; motor end plates degrade after ~**12–18 months**.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "injury"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Patient can't make an **OK sign**; sensation is normal. Nerve, and usual first step?",
+    "options": [
+      {
+        "text": "Median at the carpal tunnel — release",
+        "correct": false
+      },
+      {
+        "text": "Ulnar at the elbow — transposition",
+        "correct": false
+      },
+      {
+        "text": "PIN — exploration at the arcade of Fröhse",
+        "correct": false
+      },
+      {
+        "text": "Anterior interosseous nerve — observe (consider neuralgic amyotrophy)",
+        "correct": true
+      }
+    ],
+    "explanation": "AIN supplies FPL, index FDP and PQ and has no cutaneous branch. Spontaneous AIN palsy is often Parsonage-Turner; observe before surgery.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "compression"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Numbness over the **dorsal ulnar hand** localizes ulnar compression to where?",
+    "options": [
+      {
+        "text": "Guyon's canal",
+        "correct": false
+      },
+      {
+        "text": "The elbow (cubital tunnel)",
+        "correct": true
+      },
+      {
+        "text": "The hook of hamate",
+        "correct": false
+      },
+      {
+        "text": "The distal forearm only",
+        "correct": false
+      }
+    ],
+    "explanation": "The dorsal ulnar cutaneous branch leaves ~5 cm proximal to the wrist, so it is spared in Guyon's canal compression.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "compression"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "High radial nerve palsy: standard transfer for wrist extension?",
+    "options": [
+      {
+        "text": "PL → ECU",
+        "correct": false
+      },
+      {
+        "text": "Pronator teres → ECRB",
+        "correct": true
+      },
+      {
+        "text": "FDS ring → ECRB",
+        "correct": false
+      },
+      {
+        "text": "FCU → ECRL",
+        "correct": false
+      }
+    ],
+    "explanation": "PT → ECRB (centrally placed wrist extensor). Fingers: FCR or FCU → EDC. Thumb: PL → rerouted EPL.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "transfers"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Approximate **excursion** of the finger flexors, finger extensors and wrist flexors?",
+    "options": [
+      {
+        "text": "70 mm, 33 mm, 50 mm",
+        "correct": false
+      },
+      {
+        "text": "50 mm, 70 mm, 33 mm",
+        "correct": false
+      },
+      {
+        "text": "33 mm, 50 mm, 70 mm",
+        "correct": false
+      },
+      {
+        "text": "70 mm, 50 mm, 33 mm",
+        "correct": true
+      }
+    ],
+    "explanation": "'3-5-7': wrist 33, extensors 50, flexors 70 mm. Match excursion when choosing a donor.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "transfers"
+    ]
   }
 ]

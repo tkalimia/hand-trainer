@@ -1,0 +1,148 @@
+[
+  {
+    "type": "read",
+    "stem": "## Mangled upper extremity\n\n**Hook:** a five-system crash — bone, vessel, nerve, tendon/muscle, skin. Three or more = mangled.\n\n- Life before limb (ATLS).\n- **MESS:** skeletal energy 1–4, ischemia 1–3 (×2 if >6 h), shock 0–2, age 0–2. ≥7 historically → amputation — **built on lower limbs, unreliable in the arm.**\n- Order: debride → bone (shorten freely) → artery → vein → nerve → tendon/muscle → cover. Shunt first if ischemia is long.\n- Early definitive cover (Godina). Fasciotomy after long ischemia.\n\n**Recall:** bone gives a platform, vessel gives a future, nerve gives a reason.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "mangled"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Why is the MESS score a poor decision tool in the **upper** extremity?",
+    "options": [
+      {
+        "text": "It requires angiography",
+        "correct": false
+      },
+      {
+        "text": "It ignores ischemia time",
+        "correct": false
+      },
+      {
+        "text": "It was derived from lower-limb data and predicts upper-limb outcome poorly",
+        "correct": true
+      },
+      {
+        "text": "It double-counts age",
+        "correct": false
+      }
+    ],
+    "explanation": "MESS was validated in lower-limb trauma. In the arm, salvage is favoured more strongly because prostheses are poor and even a sensate helper hand beats a hook.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "mangled"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "hard",
+    "stem": "A mangled forearm with **8 hours of warm ischemia**. What comes first after debridement?",
+    "options": [
+      {
+        "text": "Primary nerve repair",
+        "correct": false
+      },
+      {
+        "text": "Plate fixation of radius and ulna",
+        "correct": false
+      },
+      {
+        "text": "A temporary vascular shunt",
+        "correct": true
+      },
+      {
+        "text": "Definitive flap coverage",
+        "correct": false
+      }
+    ],
+    "explanation": "With prolonged ischemia, restore flow with a shunt **before** spending time on skeletal fixation, then proceed bone → definitive artery → vein → nerve → tendon → cover.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "mangled"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Which is a **relative contraindication** to replantation?",
+    "options": [
+      {
+        "text": "Any level in a child",
+        "correct": false
+      },
+      {
+        "text": "Thumb amputation",
+        "correct": false
+      },
+      {
+        "text": "Multiple digits",
+        "correct": false
+      },
+      {
+        "text": "Single digit amputated in zone II (proximal to FDS insertion) in an adult",
+        "correct": true
+      }
+    ],
+    "explanation": "Single-digit zone II replants in adults give stiff, poorly functioning fingers. Thumb, multiple digits, palm/wrist/forearm, children and zone I single digits are strong indications.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "replant"
+    ]
+  },
+  {
+    "type": "read",
+    "stem": "## Replantation quick facts\n\n- Ischemia (approx.): **digit 12 h warm / 24 h cold**; **major 6 h warm / 12 h cold**.\n- Transport: saline-moist gauze → bag → on ice, never directly on ice.\n- Digit order (one common sequence): bone → extensor → flexor → artery → nerve → vein → skin; ~2 veins per artery.\n- **Arterial** failure: white, cold, no refill → back to OR.\n- **Venous** failure: blue, congested, brisk refill → leeches + *Aeromonas* prophylaxis.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "replant"
+    ]
+  },
+  {
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Leech therapy for venous congestion requires prophylaxis against which organism?",
+    "options": [
+      {
+        "text": "Pseudomonas aeruginosa",
+        "correct": false
+      },
+      {
+        "text": "Aeromonas hydrophila",
+        "correct": true
+      },
+      {
+        "text": "Eikenella corrodens",
+        "correct": false
+      },
+      {
+        "text": "Pasteurella multocida",
+        "correct": false
+      }
+    ],
+    "explanation": "*Aeromonas* lives in the leech gut. Cover with ciprofloxacin or TMP-SMX.",
+    "references": [
+      "Green's Operative Hand Surgery, 8e"
+    ],
+    "tags": [
+      "boards-pack",
+      "replant"
+    ]
+  }
+]
